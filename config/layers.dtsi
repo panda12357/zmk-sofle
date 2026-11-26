@@ -97,7 +97,7 @@
 &th F11 TAB  &th F1 LS(N1)  &th F2 LS(N2)  &th F3 LS(N3)    &th F4 LS(N4)   &th F5 LS(N5)    &mmv MOVE_UP       &th F6 LS(N6)   &th F7 LS(N7)     &th F8 LS(N8)              &th F9 LS(N9)             &th F10 LS(N0)   &th F12 RIGHT_BRACKET
 &trans       &hrml RALT N1  &hrml LALT N2  &hrml LSHIFT N3  &hrml LCTRL N4  &hrml LGUI N5    &mmv MOVE_LEFT     &kp N6          &kp N7            &kp N8                     &kp N9                    &kp N0           &trans
 &trans       &trans         &kp GRAVE      &kp MINUS        &kp EQUAL       &kp F11          &mmv MOVE_RIGHT    &hrmr RGUI F12  &hrmr RCTRL APOS  &hrmr RSHIFT LEFT_BRACKET  &hrmr RALT RIGHT_BRACKET  &hrmr LALT BSLH  &trans
-&trans       &trans         &trans         &trans           &trans          &trans           &mkp LCLK          &trans          &trans            &trans                     &trans                    &trans
+&trans       &trans         &trans         &trans           &trans          &trans           &mkp LCLK          &kp F13         &trans            &trans                     &trans                    &trans
             >;
 
             sensor-bindings = <&scroll_encoder>;
